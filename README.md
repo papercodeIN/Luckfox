@@ -290,8 +290,7 @@ The build date is encoded in each file name as `YYMMDD` (e.g. `..._250313.zip` =
 
 > 📦 All builds, including older versions of the same board, are also listed on the
 > [release page](https://github.com/papercodeIN/Luckfox/releases/tag/ubuntu-images).
-> Rows marked ⏳ are still being uploaded — they will appear in the table as soon as the
-> file finishes downloading from the supplier.
+> New boards and newer builds are added to that same release as they become available.
 
 ---
 
