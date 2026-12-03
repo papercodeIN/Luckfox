@@ -264,29 +264,29 @@ Click a download link to fetch the `.zip` straight from GitHub, extract it, and 
 
 The build date is encoded in each file name as `YYMMDD` (e.g. `..._250313.zip` = 13 March 2025).
 
-| 📦 Device Model | 💾 Image Type | 📏 Size | 📥 Direct Download |
-|-----------------|---------------|---------|--------------------|
-| Luckfox Pico | MicroSD Card | 659 MB | [Ubuntu_Luckfox_Pico_MicroSD_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_MicroSD_250313.zip) |
-| Luckfox Pico Mini A | MicroSD Card | 659 MB | [Ubuntu_Luckfox_Pico_Mini_A_MicroSD_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Mini_A_MicroSD_250313.zip) |
-| Luckfox Pico Mini B | MicroSD Card | 659 MB | [Ubuntu_Luckfox_Pico_Mini_B_MicroSD_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Mini_B_MicroSD_250313.zip) |
-| Luckfox Pico Mini B | MicroSD Card (7z) | 407 MB | [Luckfox_Pico_Mini_B_Ubuntu_MicroSD.7z](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_Mini_B_Ubuntu_MicroSD.7z) |
-| Luckfox Pico Plus | MicroSD Card | 659 MB | [Ubuntu_Luckfox_Pico_Plus_MicroSD_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Plus_MicroSD_250313.zip) |
-| Luckfox Pico Pro | MicroSD Card | 674 MB | [Ubuntu_Luckfox_Pico_Pro_MicroSD_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Pro_MicroSD_250313.zip) |
-| Luckfox Pico Max | MicroSD Card | 674 MB | [Ubuntu_Luckfox_Pico_Max_MicroSD_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Max_MicroSD_250313.zip) |
-| Luckfox Pico Pro / Max | MicroSD Card (7z) | 423 MB | [Luckfox_Pico_Pro_Max_Ubuntu_MicroSD.7z](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_Pro_Max_Ubuntu_MicroSD.7z) |
-| Luckfox Pico Pi | EMMC Image | 665 MB | [Ubuntu_Luckfox_Pico_Pi_EMMC_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Pi_EMMC_250313.zip) |
-| Luckfox Pico Pi W | EMMC Image | 675 MB | [Ubuntu_Luckfox_Pico_Pi_W_EMMC_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Pi_W_EMMC_250313.zip) |
-| Luckfox Pico Ultra | EMMC Image | 674 MB | [Ubuntu_Luckfox_Pico_Ultra_EMMC_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Ultra_EMMC_250313.zip) |
-| Luckfox Pico Ultra | eMMC (7z) | 428 MB | [Luckfox_Pico_Ultra_Ubuntu_eMMC.7z](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_Ultra_Ubuntu_eMMC.7z) |
-| Luckfox Pico Ultra W | EMMC Image | 664 MB | [Ubuntu_Luckfox_Pico_Ultra_W_EMMC_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Ultra_W_EMMC_250313.zip) |
-| Luckfox Pico Ultra W | eMMC (7z) | 429 MB | [Luckfox_Pico_Ultra_W_Ubuntu_eMMC.7z](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_Ultra_W_Ubuntu_eMMC.7z) |
-| Luckfox Pico WebBee | MicroSD Card | 658 MB | [Ubuntu_Luckfox_Pico_WebBee_MicroSD_250313.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_WebBee_MicroSD_250313.zip) |
-| Luckfox Pico WebBee | MicroSD Card (no build date) | 597 MB | [Luckfox_Pico_WebBee_MicroSD.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_WebBee_MicroSD.zip) |
-| Luckfox Lyra | MicroSD Card | 551 MB | [Ubuntu_Luckfox_Lyra_MicroSD_250417.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_MicroSD_250417.zip) |
-| Luckfox Lyra Plus | MicroSD Card | 551 MB | [Ubuntu_Luckfox_Lyra_Plus_MicroSD_250417.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Plus_MicroSD_250417.zip) |
-| Luckfox Lyra Ultra | eMMC Image | 551 MB | [Ubuntu_Luckfox_Lyra_Ultra_eMMC_250417.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Ultra_eMMC_250417.zip) |
-| Luckfox Lyra Ultra W | eMMC Image | 553 MB | [Ubuntu_Luckfox_Lyra_Ultra_W_eMMC_250417.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Ultra_W_eMMC_250417.zip) |
-| Luckfox Lyra Zero W | Generic Ubuntu Image | 276 MB | [Ubuntu_Luckfox_Lyra_Zero_W.zip](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Zero_W.zip) |
+| 📦 Device Model | 💾 Image Type | 📥 Download |
+|-----------------|---------------|-------------|
+| Luckfox Pico | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_MicroSD_250313.zip) |
+| Luckfox Pico Mini A | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Mini_A_MicroSD_250313.zip) |
+| Luckfox Pico Mini B | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Mini_B_MicroSD_250313.zip) |
+| Luckfox Pico Mini B | MicroSD Card (7z) | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_Mini_B_Ubuntu_MicroSD.7z) |
+| Luckfox Pico Plus | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Plus_MicroSD_250313.zip) |
+| Luckfox Pico Pro | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Pro_MicroSD_250313.zip) |
+| Luckfox Pico Max | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Max_MicroSD_250313.zip) |
+| Luckfox Pico Pro / Max | MicroSD Card (7z) | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_Pro_Max_Ubuntu_MicroSD.7z) |
+| Luckfox Pico Pi | EMMC Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Pi_EMMC_250313.zip) |
+| Luckfox Pico Pi W | EMMC Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Pi_W_EMMC_250313.zip) |
+| Luckfox Pico Ultra | EMMC Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Ultra_EMMC_250313.zip) |
+| Luckfox Pico Ultra | eMMC (7z) | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_Ultra_Ubuntu_eMMC.7z) |
+| Luckfox Pico Ultra W | EMMC Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_Ultra_W_EMMC_250313.zip) |
+| Luckfox Pico Ultra W | eMMC (7z) | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_Ultra_W_Ubuntu_eMMC.7z) |
+| Luckfox Pico WebBee | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_WebBee_MicroSD_250313.zip) |
+| Luckfox Pico WebBee | MicroSD Card (no build date) | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Luckfox_Pico_WebBee_MicroSD.zip) |
+| Luckfox Lyra | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_MicroSD_250417.zip) |
+| Luckfox Lyra Plus | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Plus_MicroSD_250417.zip) |
+| Luckfox Lyra Ultra | eMMC Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Ultra_eMMC_250417.zip) |
+| Luckfox Lyra Ultra W | eMMC Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Ultra_W_eMMC_250417.zip) |
+| Luckfox Lyra Zero W | Generic Ubuntu Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Zero_W.zip) |
 
 > 📦 All builds, including older versions of the same board, are also listed on the
 > [release page](https://github.com/papercodeIN/Luckfox/releases/tag/ubuntu-images).
