@@ -264,6 +264,9 @@ Click a download link to fetch the `.zip` straight from GitHub, extract it, and 
 
 The build date is encoded in each file name as `YYMMDD` (e.g. `..._250313.zip` = 13 March 2025).
 
+> 📥 **Shareable one-link download page:** [**DOWNLOAD.md**](DOWNLOAD.md) — the same images
+> grouped by board family, with flashing instructions. Handy for videos and social posts.
+
 | 📦 Device Model | 💾 Image Type | 📥 Download |
 |-----------------|---------------|-------------|
 | Luckfox Pico | MicroSD Card | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Pico_MicroSD_250313.zip) |
