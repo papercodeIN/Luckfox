@@ -8,13 +8,6 @@
 
 ---
 
-Every file below is stored as a **regular GitHub release asset** on the
-[**Ubuntu Images release**](https://github.com/papercodeIN/Luckfox/releases/tag/ubuntu-images) —
-no Git LFS and no repository clone needed.
-
-**How to use:** click **Download** for your board → extract the archive → flash the `.img`
-file inside with `balenaEtcher`, `dd`, or the Luckfox flashing tool.
-
 > 🗓️ Build dates are encoded in the file names as `YYMMDD`
 > (e.g. `..._250313.zip` = **13 March 2025**).
 
@@ -68,33 +61,6 @@ For boards that boot from onboard eMMC instead of a memory card.
 | Luckfox Lyra Ultra | EMMC Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Ultra_eMMC_250417.zip) |
 | Luckfox Lyra Ultra W | EMMC Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Ultra_W_eMMC_250417.zip) |
 | Luckfox Lyra Zero W | Generic Ubuntu Image | [Download](https://github.com/papercodeIN/Luckfox/releases/download/ubuntu-images/Ubuntu_Luckfox_Lyra_Zero_W.zip) |
-
----
-
-## 🛠️ Flashing quick start
-
-**1. Download & extract**
-
-- `.zip` → extract with your OS file manager / `unzip`
-- `.7z` → extract with [7-Zip](https://www.7-zip.org/)
-
-You end up with an `.img` file.
-
-**2. Flash**
-
-- **MicroSD images** → write to a card with [balenaEtcher](https://etcher.balanced.io/) or:
-  ```bash
-  sudo dd if=luckfox.img of=/dev/sdX bs=4M status=progress conv=fsync
-  ```
-  > ⚠️ Replace `/dev/sdX` with your card's device — writing to the wrong disk erases it.
-
-- **eMMC images** → use the Luckfox flashing tool over USB (see the
-  [Luckfox wiki](https://wiki.luckfox.com/)).
-- **Lyra Zero W** → generic Ubuntu image; follow the Lyra flashing notes in the wiki.
-
-**3. Boot**
-
-Insert the card (or power on for eMMC), connect USB/serial, and boot.
 
 ---
 
